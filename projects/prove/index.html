@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0f1117">
   <meta name="description" content="PROVE specifies scene-grounded success conditions and checks them against rollout observations. PROVE-Lite turns terminal diagnoses into graded rewards for policy learning.">
   <title>PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="canonical" href="https://sj-li.com/projects/prove/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PROVE | Human-Aligned Evaluation of Mobile Manipulation">
@@ -16,21 +17,23 @@
   <link rel="stylesheet" href="../../assets/css/site-colors.css">
   <link rel="stylesheet" href="../../assets/css/fonts.css">
   <link rel="stylesheet" href="../shared/style.css?v=20261125-theme">
-  <link rel="stylesheet" href="style.css?v=20261125-theme">
+  <link rel="stylesheet" href="style.css?v=20261218-logo">
   <script src="../shared/main.js" defer></script>
   <script src="examples.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="PROVE, back to top"><span>PR</span><span>OVE</span></a>
+    <a class="brand" href="#top" aria-label="PROVE, back to top"><img class="brand-logo logo-light" src="images/logo.png" width="28" height="28" alt="" aria-hidden="true"><img class="brand-logo logo-dark" src="images/logo-dark.png" width="28" height="28" alt="" aria-hidden="true"><span class="brand-wordmark"><span class="brand-accent">PR</span><span class="brand-rest">OVE</span></span></a>
     <nav class="topnav" aria-label="Main navigation">
       <a href="#method">Method</a>
       <a href="#prove-lite">PROVE-Lite</a>
       <a href="#results">Results</a>
+      <a href="#resources">Resources</a>
       <a href="#BibTeX">Citation</a>
     </nav>
     <div class="top-resources">
       <a class="top-paper" href="https://arxiv.org/abs/2611.33733">arXiv</a>
+      <a class="top-paper" href="https://github.com/nihaocirs/PROVE">Code</a>
       <a class="top-paper" href="../../index.html#publications">Publications</a>
       <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" title="Toggle theme" type="button"><span aria-hidden="true" id="theme-icon">☀</span></button>
     </div>
@@ -39,13 +42,16 @@
   <main id="top">
     <section class="hero page-width" aria-labelledby="hero-title">
       <p class="hero-kicker"><span class="kicker-line" aria-hidden="true"></span>arXiv 2026</p>
-      <h1 id="hero-title" class="hero-paper-heading"><span class="wordmark"><span class="wordmark-geo">PR</span><span class="wordmark-reader">OVE</span></span>: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation</h1>
+      <h1 id="hero-title" class="hero-paper-heading"><span class="wordmark"><img class="hero-logo logo-light" src="images/logo.png" width="44" height="44" alt="" aria-hidden="true"><img class="hero-logo logo-dark" src="images/logo-dark.png" width="44" height="44" alt="" aria-hidden="true"><span class="wordmark-geo">PR</span><span class="wordmark-reader">OVE</span></span>: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation</h1>
       <div class="hero-authors">
         <p class="author-names"><span>Bowen Lyu</span> <span>Yunan Liu</span> <span>Liaoyuan Fan</span> <span>Qinchuan Cheng</span> <span>Jiafei Duan</span> <span>Cheston Tan</span> <span><a href="../../index.html">Shijie Li</a></span></p>
       </div>
       <p class="hero-summary">Define what success looks like before seeing the outcome. Verify it against what the robot actually did.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="https://arxiv.org/pdf/2611.33733">Read the paper</a>
+        <a class="button button-outline" href="https://github.com/nihaocirs/PROVE">Code</a>
+        <a class="button button-outline" href="https://huggingface.co/datasets/nihaocris/PROVE-Bench">PROVE-Bench</a>
+        <a class="button button-outline" href="https://huggingface.co/nihaocris/PROVE-Lite">PROVE-Lite</a>
         <a class="button button-outline" href="#demo">Watch the demo</a>
       </div>
     </section>
@@ -82,19 +88,20 @@
         <a href="#examples">Examples</a>
         <a href="#prove-lite">PROVE-Lite</a>
         <a href="#results">Results</a>
+        <a href="#resources">Resources</a>
         <a href="#BibTeX">Citation</a>
       </nav>
       <div class="story-main">
         <section class="section section-first" id="abstract" aria-labelledby="abstract-title">
           <h2 id="abstract-title">Abstract</h2>
           <p>Household manipulation admits several valid outcomes, even for the same instruction. Evaluators must account for the scene layout, the target object and the state of fixtures. On RoboCasa365, native simulator predicates agree with human labels on 69.09% of rollouts, and a frontier direct VLM judge reaches 86.12%.</p>
-          <p><strong>PROVE</strong> builds a scene-specific success specification before evaluating a rollout. It progressively refines textual conditions using the instruction, initial scene, object reference and a generated goal image. To verify success, it checks the resulting conditions against terminal observations. On 6,500 human-annotated rollouts across 65 atomic actions, PROVE achieves <strong>96.83% human agreement</strong> and changes the ranking of four open-source robot policies relative to native evaluation.</p>
-          <p><strong>PROVE-Lite</strong> distills the evaluator into a reference-free 4B model that jointly predicts the outcome and the physical state of each task condition. It reaches 91.20% human agreement at about 38× lower latency than PROVE. Its diagnoses support a graded terminal reward that improves PPO post-training over simulator and binary PROVE-Lite rewards.</p>
+          <p><strong>PROVE</strong> builds a scene-specific success specification before evaluating a rollout. It progressively refines textual conditions using the instruction, initial scene, object reference and a generated goal image. To verify success, it checks the resulting conditions against terminal observations. On <a href="https://huggingface.co/datasets/nihaocris/PROVE-Bench">PROVE-Bench</a> (6,500 human-annotated rollouts across 65 atomic actions), PROVE achieves <strong>96.83% human agreement</strong> and changes the ranking of four open-source robot policies relative to native evaluation.</p>
+          <p><strong>PROVE-Lite</strong> distills the evaluator into a reference-free 4B model (<code>Qwen3.5-4B</code> with LoRA and decision/condition heads) that jointly predicts the outcome and the physical state of each task condition. It reaches 91.20% human agreement at about 38× lower latency than PROVE. Its diagnoses support a graded terminal reward that improves PPO post-training over simulator and binary PROVE-Lite rewards.</p>
         </section>
 
         <section class="section" id="method" aria-labelledby="method-title">
           <h2 id="method-title">Predict to specify. Observe to verify.</h2>
-          <p>One frozen Qwen3-VL-8B model refines the success criteria in three stages. In the paper’s cabinet example, early criteria require putting the mug inside and closing the door. The initial scene shows the door was already open, and a target-object reference identifies the blue mug. A generated goal image then helps specify full containment, stable support and release.</p>
+          <p>One frozen <a href="https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct">Qwen3-VL-8B-Instruct</a> model refines the success criteria in three stages (<code>M1</code> → <code>M2</code> → <code>M3</code>). In the paper’s cabinet example, early criteria require putting the mug inside and closing the door. The initial scene shows the door was already open, and a target-object reference identifies the blue mug. A generated goal image then helps specify full containment, stable support and release.</p>
           <figure class="figure-frame">
             <a class="figure-image-link" href="images/method.webp"><img src="images/method.webp" width="1488" height="534" loading="lazy" decoding="async" alt="PROVE grounds the goal, refines the conditions through M1, M2 and M3, then checks verified outcomes using terminal camera observations."></a>
             <figcaption class="figure-note"><strong>PROVE overview.</strong> The goal image informs the textual criteria during specification. Once those criteria are fixed, the verifier checks six terminal frames across three camera views and returns a verdict and the main observable reason for failure.</figcaption>
@@ -154,7 +161,7 @@
 
         <section class="section" id="prove-lite" aria-labelledby="lite-title">
           <h2 id="lite-title">PROVE-Lite for policy learning</h2>
-          <p>PROVE labels 32,500 training rollouts from scenes disjoint from the benchmark. PROVE-Lite learns from these pseudo-labels and reads the task prompt and terminal frames in a single forward pass. Two heads predict binary success and the terminal state of each active condition. The model needs no reference images during inference.</p>
+          <p>PROVE labels 32,500 training rollouts from scenes disjoint from the benchmark. PROVE-Lite distills these pseudo-labels onto <a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen3.5-4B</a> with a LoRA adapter and two task heads covering 44 terminal condition classes across 65 atomic actions. It reads only the task prompt and terminal frames in a single forward pass—no reference images or goal generation are needed during inference.</p>
           <div class="lite-layout">
             <figure class="figure-frame">
               <a class="figure-image-link" href="images/prove-lite.webp"><img src="images/prove-lite.webp" width="952" height="1084" loading="lazy" decoding="async" alt="PROVE labels rollouts offline, then PROVE-Lite predicts success and condition states in one pass. The diagnosis produces a graded PPO reward."></a>
@@ -210,6 +217,32 @@
           </figure>
         </section>
 
+        <section class="section" id="resources" aria-labelledby="resources-title">
+          <h2 id="resources-title">Code, benchmark &amp; checkpoints</h2>
+          <p>We release inference and evaluation code for both PROVE and PROVE-Lite under Apache-2.0, alongside the human-annotated benchmark and distilled checkpoint.</p>
+          <div class="resource-grid">
+            <article class="resource-card">
+              <span class="resource-kind">Code · Apache-2.0</span>
+              <h3>PROVE &amp; PROVE-Lite</h3>
+              <p>Multi-stage <code>M1</code>/<code>M2</code>/<code>M3</code> evaluation on frozen <code>Qwen3-VL-8B-Instruct</code>, single-pass <code>Qwen3.5-4B</code> inference, the 65-action / 44-class condition schema, and graded terminal reward computation.</p>
+              <a class="resource-link" href="https://github.com/nihaocirs/PROVE">View on GitHub →</a>
+            </article>
+            <article class="resource-card">
+              <span class="resource-kind">Dataset · Hugging Face</span>
+              <h3>PROVE-Bench</h3>
+              <p>6,500 human-annotated rollouts across 65 RoboCasa365 atomic actions (3,762 successes, 2,738 failures), with 38,995 terminal three-view frames (<code>-1.0</code> to <code>0.0 s</code>), initial scenes, object references, and pre-generated goal images.</p>
+              <a class="resource-link" href="https://huggingface.co/datasets/nihaocris/PROVE-Bench">Download dataset →</a>
+            </article>
+            <article class="resource-card">
+              <span class="resource-kind">Checkpoint · Hugging Face</span>
+              <h3>PROVE-Lite (4B)</h3>
+              <p>Distilled <code>Qwen3.5-4B</code> LoRA adapter with binary decision and condition-state heads. Runs in a single pass at 0.27 s/episode and 8.97 GB peak VRAM on an NVIDIA RTX PRO 4500.</p>
+              <a class="resource-link" href="https://huggingface.co/nihaocris/PROVE-Lite">Download weights →</a>
+            </article>
+          </div>
+          <p class="resource-note">The release provides inference, metrics, and reward code (training data and training scripts are not included). See the <a href="https://github.com/nihaocirs/PROVE#setup">repository README</a> for environment setup and reproduction commands.</p>
+        </section>
+
         <section class="section authors-section" id="BibTeX" aria-labelledby="citation-title">
           <h2 id="citation-title">Citation</h2>
           <div class="citation-head"><span>BibTeX</span><button id="copy-citation" type="button">Copy BibTeX</button></div>
@@ -226,7 +259,7 @@
 
   <footer class="footer">
     <div class="page-width">
-      <a class="brand" href="#top" aria-label="PROVE, back to top"><span>PR</span><span>OVE</span></a>
+      <a class="brand" href="#top" aria-label="PROVE, back to top"><img class="brand-logo logo-light" src="images/logo.png" width="26" height="26" alt="" aria-hidden="true"><img class="brand-logo logo-dark" src="images/logo-dark.png" width="26" height="26" alt="" aria-hidden="true"><span class="brand-wordmark"><span class="brand-accent">PR</span><span class="brand-rest">OVE</span></span></a>
       <a href="../../index.html#publications">Back to publications</a>
     </div>
   </footer>

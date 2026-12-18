@@ -14,9 +14,6 @@ assets/papers/            Curated thumbnails and source/selection metadata
 gif/                      Published paper animations
 gif_todo/                 Local GIF authoring workspace (ignored by Git)
 cv/                       Existing public CV URLs
-backup/                   Previous Jekyll website, sources and browsable snapshot
-backup/review/figures/    Per-paper before/after image review and reading notes
-backup/review/layout/     Earlier layout-comparison screenshots
 ```
 
 ## Preview and publish
@@ -27,4 +24,4 @@ Edit `index.html`, `assets/css/main.css` and `assets/js/main.js` directly. Publi
 
 Commit and push to `main` to trigger the existing GitHub Pages deployment. No package installation or Jekyll build is required for the live site. Keep `CNAME` and `.nojekyll` in the repository root.
 
-The previous homepage is available at `/backup/`; existing `/about/` and `/about.html` links redirect to the new homepage. CV files retain their previous `/cv/` URLs. Search engines are directed to the new homepage; archived HTML is marked `noindex`.
+Existing `/about/` and `/about.html` links redirect to the homepage. CV files retain their previous `/cv/` URLs.

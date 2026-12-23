@@ -14,7 +14,7 @@ assets/papers/            Curated thumbnails and source/selection metadata
 gif/                      Published paper animations
 gif_todo/                 Local GIF authoring workspace (ignored by Git)
 projects/                 Paper project pages
-workshops/                Workshop homepages (e.g. workshops/emr/2026/, 2027/)
+workshops/                Redirects to the workshop sites (separate repos: EMR_1st, EMR_2nd)
 2nd_EMR/                  Local EMR proposal drafts (ignored by Git)
 cv/                       Existing public CV URLs
 ```

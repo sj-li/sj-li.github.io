@@ -10,5 +10,5 @@ node_modules/
 # Local GIF authoring workspace; published animations live in gif/.
 /gif_todo/
 
-# Local workshop proposal drafts; published workshop pages live in workshops/.
+# Local workshop proposal drafts; published workshop sites have their own repos.
 /2nd_EMR/

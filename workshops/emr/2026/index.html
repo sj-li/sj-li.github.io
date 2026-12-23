@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1st EMR Workshop @ ECCV 2026 (Archive)</title>
+    <meta name="description" content="Archived website for the 1st Workshop on Embodied Multimodal Reasoning in Physical Environments (EMR) at ECCV 2026 in Malmö, Sweden.">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../2027/assets/site.css">
+    <script src="../2027/assets/site.js" defer></script>
+</head>
+
+<body class="min-h-screen">
+    <!-- Archive banner -->
+    <div class="border-b border-line bg-accent-soft px-4 py-2.5 text-center text-sm text-ink">
+        <p>
+            <span class="mr-2 inline-block rounded-full bg-accent px-2.5 py-0.5 text-xs font-semibold text-white">Archive</span>
+            1st Edition &middot; EMR @ ECCV 2026 (Malmö).
+            <a href="../2027/index.html" class="ml-1.5 font-semibold text-accent underline underline-offset-4 hover:text-accent-deep">Visit the 2nd Edition at CVPR 2027 &rarr;</a>
+        </p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="sticky top-0 z-50 w-full">
+        <nav class="border-b border-black/[0.07] bg-[#f6f9fa]/90 backdrop-blur-xl">
+            <div class="container mx-auto max-w-6xl px-4">
+                <div class="flex h-16 items-center justify-between">
+                    <a href="#" class="brand text-lg font-extrabold tracking-tight text-accent">EMR <span class="font-medium text-muted">@ ECCV 2026</span></a>
+                    <div class="hidden items-center gap-5 lg:flex">
+                        <a href="#about" class="nav-link text-sm font-medium">About</a>
+                        <a href="#call-for-papers" class="nav-link text-sm font-medium">Call for Papers</a>
+                        <a href="#challenge" class="nav-link text-sm font-medium">Challenge</a>
+                        <a href="#speakers" class="nav-link text-sm font-medium">Speakers</a>
+                        <a href="#schedule" class="nav-link text-sm font-medium">Program</a>
+                        <a href="#organizers" class="nav-link text-sm font-medium">Organizers</a>
+                        <a href="#contact" class="nav-link text-sm font-medium">Contact</a>
+                        <div class="relative">
+                            <button type="button" data-menu aria-controls="editions-menu" aria-expanded="false" class="btn btn-quiet !gap-1.5 !px-3.5 !py-1.5 !text-xs">
+                                Editions
+                                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                            </button>
+                            <div id="editions-menu" class="absolute right-0 mt-2 hidden w-60 overflow-hidden rounded-xl border border-line bg-white py-1.5 text-sm shadow-xl">
+                                <a href="../2027/index.html" class="block px-4 py-2.5 text-ink hover:text-accent">2nd edition, CVPR 2027</a>
+                                <a href="#" class="block bg-accent-soft px-4 py-2.5 font-semibold text-accent">1st edition, ECCV 2026</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" data-menu aria-controls="mobile-menu" aria-expanded="false" aria-label="Menu" class="rounded-lg border border-[#b4d8e0] p-2.5 text-ink lg:hidden">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+                <div id="mobile-menu" class="hidden space-y-1 pb-4 lg:hidden">
+                    <a href="#about" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">About</a>
+                    <a href="#call-for-papers" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Call for Papers</a>
+                    <a href="#challenge" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Challenge</a>
+                    <a href="#speakers" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Speakers</a>
+                    <a href="#schedule" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Program</a>
+                    <a href="#organizers" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Organizers</a>
+                    <a href="#contact" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Contact</a>
+                    <a href="../2027/index.html" class="block border-t border-line px-3 pt-3 font-semibold text-accent">2nd edition, CVPR 2027</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main class="container mx-auto max-w-6xl px-4 py-10 md:py-14">
+
+        <header class="hero-shell fade-up mb-12 overflow-hidden rounded-2xl">
+            <div class="px-6 py-7 md:px-9 md:py-9">
+                <p class="font-semibold text-accent">1st Edition &middot; ECCV 2026 Workshop</p>
+                <h1 class="mt-2 max-w-4xl text-3xl font-extrabold leading-tight tracking-tight text-ink md:text-[2.6rem]">Embodied Multimodal Reasoning<br class="hidden sm:block"> in Physical Environments</h1>
+                <p class="mt-4 font-semibold text-ink">Date: Sep 9, 2026 &middot; Location: Malmö, Sweden</p>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="emr_workshop_poster.png" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Workshop Poster (PNG)</a>
+                    <a href="emr_workshop_poster.html" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">Interactive Poster (HTML)</a>
+                </div>
+            </div>
+            <img src="img/teaser.webp" alt="EMR Workshop teaser" class="block h-56 w-full object-cover sm:h-80 md:h-[26rem]" decoding="async" />
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">About the Workshop</h2>
+            <p class="mb-4 max-w-4xl text-[1.05rem] leading-relaxed">
+                Robots eventually must operate in physical environments and perceive through multimodal sensing.
+                Embodied reasoning is therefore critical as it must comprehend physical constraints and multimodal sensory inputs within the complex task contexts.
+                Different from most studies on general multimodal understanding and reasoning, embodied AI scenarios introduce several unique challenges:
+            </p>
+            <ul class="list-disc pl-6 mb-4 space-y-2">
+                <li><strong>Robot-centric multimodal reasoning:</strong> Reasoning must extend beyond human-centric modalities such as vision/text to incorporate robot-centric sensory modalities, including tactile, proprioceptive, and force feedback.</li>
+                <li><strong>Physically-grounded multimodal reasoning:</strong> Reasoning must proceed in a physically valid manner to ensure that plans and actions are executable.</li>
+                <li><strong>Interaction-oriented multimodal reasoning:</strong> Agents must interact with the environment and humans, which is inherently multimodal; modeling and understanding such interactions and their effects across modalities remain a fundamental challenge.</li>
+            </ul>
+            <p class="mb-6 max-w-4xl text-[1.05rem] leading-relaxed">
+                This workshop focuses on the design of multimodal reasoning for deployable embodied agents, with an emphasis on robot-centric, physically-grounded, and interaction-centric reasoning across embodied tasks such as navigation and manipulation.
+                We encourage contributions that study how multimodal reasoning can be represented, updated, and evaluated under interactive scenarios considering robot-specific sensing modalities and realistic physical constraints across diverse application settings.
+            </p>
+            <div>
+                <h3 class="font-semibold mb-3 text-ink">Topics:</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Embodied Multimodal Reasoning</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Robotic Multimodal Reasoning</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Physically Grounded Reasoning</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Human-Centric Multimodal Reasoning</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Long-Horizon / Action-based Reasoning</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Embodied Navigation / Manipulation</span>
+                    <span class="topic-chip rounded-full px-3.5 py-1.5 text-sm font-medium">Benchmarks for Embodied Reasoning</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call for Papers -->
+        <section id="call-for-papers" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Call for Papers</h2>
+
+            <div class="mb-8">
+                <h3 class="text-lg font-bold text-ink mb-4">Topics</h3>
+                <p class="mb-4">We invite submissions on topics including, but not limited to:</p>
+                <div class="grid md:grid-cols-2 gap-x-4 gap-y-2">
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Embodied Multimodal Reasoning</li>
+                        <li>Robotic Multimodal Reasoning</li>
+                        <li>Physically Grounded Reasoning</li>
+                        <li>Human-Centric Multimodal Reasoning</li>
+                    </ul>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>Long-Horizon and Action-Conditioned Reasoning</li>
+                        <li>Embodied Navigation and Manipulation</li>
+                        <li>Evaluation and Benchmarks for Embodied Reasoning</li>
+                        <li>Multimodal Interaction, Grounding, and Planning</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-lg font-bold text-ink mb-4">Important Dates (2026 Archive)</h3>
+                <div class="overflow-x-auto rounded-xl border border-line bg-white">
+                    <table class="w-full text-left border-collapse">
+                        <tbody class="text-ink divide-y divide-line">
+                            <tr>
+                                <td class="px-2 py-4 md:px-4 font-medium text-accent w-1/3">Full-length Papers Submission</td>
+                                <td class="px-2 py-4 md:px-4 w-1/3">July 19, 2026 (23:59 AoE)</td>
+                                <td class="px-2 py-4 md:px-4 text-muted">Completed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-2 py-4 md:px-4 font-medium text-accent w-1/3">Extended Abstracts Submission</td>
+                                <td class="px-2 py-4 md:px-4 w-1/3">July 24, 2026 (23:59 AoE)</td>
+                                <td class="px-2 py-4 md:px-4 text-muted">Completed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-2 py-4 md:px-4 font-medium text-accent w-1/3">Notification</td>
+                                <td class="px-2 py-4 md:px-4 w-1/3">August 7, 2026</td>
+                                <td class="px-2 py-4 md:px-4 text-muted">Completed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-2 py-4 md:px-4 font-medium text-accent w-1/3">Final Version</td>
+                                <td class="px-2 py-4 md:px-4 w-1/3">August 14, 2026</td>
+                                <td class="px-2 py-4 md:px-4 text-muted">Completed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-lg font-bold text-ink mb-4">Submission Guidelines</h3>
+                <p class="mb-4">We encouraged two types of submissions:</p>
+                <ul class="list-disc pl-5 space-y-4 mb-6">
+                    <li>
+                        <strong>Full-length papers with proceedings.</strong> Limited to 14 pages (excluding references) following ECCV submission policies. Accepted papers were featured in the ECCV 2026 workshop proceedings.
+                    </li>
+                    <li>
+                        <strong>Extended abstracts (non-archived).</strong> Previously published work on relevant topics of the workshop (up to 4 pages, excluding references), not indexed or published in the proceedings.
+                    </li>
+                </ul>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EMR" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary">
+                        View ECCV 2026 OpenReview
+                    </a>
+                    <a href="../2027/index.html#call-for-papers"
+                        class="btn btn-quiet">
+                        Submit to CVPR 2027 Edition &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Challenge Section -->
+        <section id="challenge" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Challenge: VLNVerse (1st Edition)</h2>
+            <p class="mb-4 max-w-4xl text-[1.05rem] leading-relaxed">
+                This workshop hosted an embodied challenge for assessing physically-grounded multimodal reasoning within realistic physical constraints.
+                The challenge, <strong>VLNVerse</strong>, featured embodied navigation where agents integrate perception, memory, and action-conditioned reasoning over long horizons (115 registered participants, ~20 teams, 2,217 submissions).
+            </p>
+            <p class="mb-4 max-w-4xl text-[1.05rem] leading-relaxed">
+                <strong>Challenge Deadline:</strong> August 15, 2026 (23:59 AoE) &middot; <span class="text-muted">Completed</span>
+            </p>
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+                <div class="info-card !p-5">
+                    <img src="img/challenge/VLN.webp" alt="Vision-Language Navigation" class="mb-4 aspect-[3/2] w-full rounded-xl object-cover" loading="lazy" decoding="async" />
+                    <h3 class="text-base font-bold text-ink">Vision-Language Navigation</h3>
+                    <p class="mt-1 text-sm leading-relaxed text-muted">Navigate following natural language instructions</p>
+                </div>
+                <div class="info-card !p-5">
+                    <img src="img/challenge/ObjNav.webp" alt="Object-Goal Navigation" class="mb-4 aspect-[3/2] w-full rounded-xl object-cover" loading="lazy" decoding="async" />
+                    <h3 class="text-base font-bold text-ink">Object-Goal Navigation</h3>
+                    <p class="mt-1 text-sm leading-relaxed text-muted">Navigate to find target objects</p>
+                </div>
+            </div>
+            <div class="mt-4 flex flex-wrap gap-3">
+                <a href="https://github.com/sihaoevery/vlnverse_emr" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-quiet">
+                    Code &amp; Data
+                </a>
+                <a href="https://www.codabench.org/competitions/17009/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    CodaBench Archive
+                </a>
+                <a href="../2027/index.html#challenge"
+                    class="btn btn-quiet">
+                    2nd VLNVerse Challenge (2027) &rarr;
+                </a>
+            </div>
+        </section>
+
+        <!-- Invited Speakers -->
+        <section id="speakers" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Invited Speakers</h2>
+            <div class="mx-auto flex max-w-3xl flex-wrap justify-center gap-4">
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/andreas_geiger.jpg" alt="Andreas Geiger" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://www.cvlibs.net/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Andreas Geiger</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">University of Tübingen</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/pollefeys-marc_h.webp" alt="Marc Pollefeys" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://people.inf.ethz.ch/marc.pollefeys/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Marc Pollefeys</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">ETH Zurich / Microsoft</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/katerina_fragkiadaki.webp" alt="Katerina Fragkiadaki" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://www.cs.cmu.edu/~katef/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Katerina Fragkiadaki</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Carnegie Mellon University</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/yukezhu.webp" alt="Yuke Zhu" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://www.cs.utexas.edu/~yukez/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Yuke Zhu</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">UT Austin / NVIDIA</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/jiajun_wu.jpg" alt="Jiajun Wu" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://jiajunwu.net/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Jiajun Wu</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Stanford University</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/speakers/chuang_gan.webp" alt="Chuang Gan" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://people.csail.mit.edu/ganchuang/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Chuang Gan</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">UMass Amherst / MIT-IBM Watson AI Lab</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program / Schedule -->
+        <section id="schedule" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Program</h2>
+            <p class="mb-4 text-sm text-muted">Sep 9, 2026 &middot; All times in Malmö, Sweden (CEST)</p>
+            <div class="overflow-x-auto rounded-xl border border-line bg-white">
+                <table class="w-full text-left border-collapse text-ink">
+                    <thead class="border-b border-line bg-accent-soft text-sm font-semibold">
+                        <tr>
+                            <th class="px-2 md:px-5 py-3 text-ink">Time</th>
+                            <th class="hidden px-5 py-3 text-ink md:table-cell">Start</th>
+                            <th class="hidden px-5 py-3 text-ink md:table-cell">End</th>
+                            <th class="px-2 md:px-5 py-3 text-ink">Program</th>
+                            <th class="px-2 md:px-5 py-3 text-ink">Speaker</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-line text-sm md:text-base">
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">08:30-08:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">08:30</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">08:40</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Opening Remarks</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">08:40-09:20</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">08:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">09:20</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 1</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Marc Pollefeys</td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">09:20-10:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">09:20</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">10:00</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 2</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Jiajun Wu</td>
+                        </tr>
+                        <tr class="bg-[#f3f8f9]">
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">10:00-11:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">10:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">11:00</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Coffee Break</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">11:00-11:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">11:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">11:40</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 3</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Katerina Fragkiadaki</td>
+                        </tr>
+                        <tr class="bg-[#f3f8f9]">
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">11:40-12:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">11:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">12:00</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Sponsor Talk</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr class="bg-[#f3f8f9]">
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">12:00-13:45</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">12:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">13:45</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Lunch</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">13:45-14:25</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">13:45</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">14:25</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 4</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Yuke Zhu</td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">14:25-15:05</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">14:25</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">15:05</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 5</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Andreas Geiger</td>
+                        </tr>
+                        <tr class="bg-[#f3f8f9]">
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">15:00-16:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">15:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">16:00</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Coffee Break</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">16:00-16:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">16:00</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">16:40</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Invited Talk 6</td>
+                            <td class="px-1.5 md:px-5 py-3.5 md:whitespace-nowrap">Chuang Gan</td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">16:40-17:20</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">16:40</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">17:20</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">VLNVerse Challenge Presentation</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                        <tr>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-accent whitespace-nowrap">17:20-17:30</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">17:20</td>
+                            <td class="hidden px-5 py-3.5 whitespace-nowrap md:table-cell">17:30</td>
+                            <td class="px-2 md:px-5 py-3.5 font-semibold text-ink">Closing Remarks</td>
+                            <td class="px-2 md:px-5 py-3.5 text-muted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="info-card mt-4 text-sm">
+                <div class="font-semibold text-ink">Poster Sessions (ECCV, separate from workshop program)</div>
+                <div class="mt-2 flex flex-col gap-1">
+                    <div><span class="font-semibold text-ink">Session 1:</span> 11:55-13:00 <span class="ml-2 text-muted">Poster IDs 384-408</span></div>
+                    <div><span class="font-semibold text-ink">Session 2:</span> 17:00-18:00 <span class="ml-2 text-muted">Poster IDs 395-419</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organizers -->
+        <section id="organizers" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Organizers</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/lsj.jpg" alt="Shijie Li" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://sj-li.com/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Shijie Li</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">A*STAR</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/linsihao.jpeg" alt="Sihao Lin" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://sihaoevery.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Sihao Lin</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">University of Adelaide</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/yiming_wang.webp" alt="Yiming Wang" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://www.yimingwang.me/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Yiming Wang</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Fondazione Bruno Kessler</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/wenjing.webp" alt="Wenjing Bian" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://bianwenjing.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Wenjing Bian</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">University of Tübingen</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/angel.jpg" alt="Angel Xuan Chang" class="w-full h-full object-cover object-[50%_30%]" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://angelxuanchang.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Angel Xuan Chang</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Simon Fraser University</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/alessio_compressed.webp" alt="Alessio Del Bue" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://www.linkedin.com/in/alessiodelbue/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Alessio Del Bue</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Generative Bionics</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/christian.webp" alt="Christian Wolf" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://europe.naverlabs.com/people_user_naverlabs/Christian-Wolf/?profiletab=main" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Christian Wolf</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Naver Labs Europe</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/federico.webp" alt="Federico Tombari" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://federicotombari.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Federico Tombari</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">Google / TU Munich</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/jiajun_liu.jpg" alt="Dr Jiajun Liu" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://people.csiro.au/L/J/ryan-liu" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Dr Jiajun Liu</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">CSIRO</p>
+                </div>
+                <div class="person-card flex w-[calc(50%-0.5rem)] flex-col items-center rounded-2xl px-3 py-5 text-center sm:w-[12.25rem]">
+                    <div class="mb-4 h-28 w-28 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-line">
+                        <img src="img/organizers/wuqi.jpeg" alt="Qi Wu" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                    </div>
+                    <h3 class="max-w-full break-words text-base font-extrabold tracking-tight text-ink">
+                        <a href="https://researchers.adelaide.edu.au/profile/qi.wu01" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Qi Wu</a>
+                    </h3>
+                    <p class="mt-1 text-sm leading-snug text-muted">University of Adelaide</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sponsors" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Sponsors</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://robotics.imotion.ai/" target="_blank" rel="noopener noreferrer"
+                    class="person-card flex w-60 flex-col items-center rounded-2xl p-6">
+                    <div class="w-44 h-20 mb-4 flex items-center justify-center bg-white rounded-md overflow-hidden">
+                        <img src="img/sponsors/ruyi_dynamics.webp" alt="RUYi DYNAMICS" class="w-full h-full object-contain p-3" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="font-bold text-lg text-ink text-center">RUYi DYNAMICS</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="panel mb-10 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Contact</h2>
+            <p class="max-w-4xl">For any inquiries about the 1st edition archive, please reach out via email:</p>
+            <ul class="list-disc pl-5 mt-2">
+                <li>Shijie Li (<a href="mailto:Li_Shijie@a-star.edu.sg" class="text-accent hover:underline">Li_Shijie@a-star.edu.sg</a>)</li>
+                <li>Qi Wu (<a href="mailto:qi.wu01@adelaide.edu.au" class="text-accent hover:underline">qi.wu01@adelaide.edu.au</a>)</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-line py-8 text-center">
+        <p class="text-sm text-muted">&copy; 2026 EMR Workshop Organizers &middot; <a href="../2027/index.html" class="text-accent hover:underline">2nd Edition @ CVPR 2027</a></p>
+    </footer>
+
+</body>
+
+</html>

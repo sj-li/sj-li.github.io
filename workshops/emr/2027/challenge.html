@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2nd VLNVerse Challenge · EMR @ CVPR 2027</title>
+    <meta name="description" content="Vision-language and object-goal navigation in dynamic Isaac Sim scenes, evaluated on success and cost. Tracks, timeline, setup, and proposed rules.">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="canonical" href="https://sj-li.com/workshops/emr/2027/challenge.html">
+    <meta property="og:title" content="2nd VLNVerse Challenge · EMR @ CVPR 2027">
+    <meta property="og:description" content="Vision-language and object-goal navigation in dynamic Isaac Sim scenes, evaluated on success and cost. Tracks, timeline, setup, and proposed rules.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sj-li.com/workshops/emr/2027/challenge.html">
+    <meta property="og:image" content="https://sj-li.com/workshops/emr/2027/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="2nd VLNVerse Challenge · EMR @ CVPR 2027">
+    <meta name="twitter:description" content="Vision-language and object-goal navigation in dynamic Isaac Sim scenes, evaluated on success and cost. Tracks, timeline, setup, and proposed rules.">
+    <meta name="twitter:image" content="https://sj-li.com/workshops/emr/2027/assets/og-image.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js" defer></script>
+</head>
+<body class="min-h-screen">
+    <div class="sticky top-0 z-50 w-full">
+        <nav class="border-b border-black/[0.07] bg-[#f6f9fa]/90 backdrop-blur-xl">
+            <div class="container mx-auto max-w-6xl px-4">
+                <div class="flex h-16 items-center justify-between">
+                    <a href="index.html" class="brand text-lg font-extrabold tracking-tight text-accent">
+                        EMR <span class="font-medium text-muted">@ CVPR 2027</span>
+                    </a>
+                    <div class="hidden items-center gap-5 lg:flex">
+                        <a href="index.html#about" class="nav-link text-sm font-medium">About</a>
+                        <a href="index.html#challenge" class="nav-link active text-sm font-medium">Challenge</a>
+                        <a href="index.html#speakers" class="nav-link text-sm font-medium">Speakers</a>
+                        <a href="index.html#schedule" class="nav-link text-sm font-medium">Schedule</a>
+                        <a href="call-for-papers.html" class="nav-link text-sm font-medium">Call for Papers</a>
+                        <a href="index.html#organizers" class="nav-link text-sm font-medium">Organizers</a>
+                        <a href="index.html#contact" class="nav-link text-sm font-medium">Contact</a>
+                        <div class="relative">
+                            <button type="button" data-menu aria-controls="editions-menu" aria-expanded="false" class="btn btn-quiet !gap-1.5 !px-3.5 !py-1.5 !text-xs">
+                                Editions
+                                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                            </button>
+                            <div id="editions-menu" class="absolute right-0 mt-2 hidden w-60 overflow-hidden rounded-xl border border-line bg-white py-1.5 text-sm shadow-xl">
+                                <a href="index.html" class="block bg-accent-soft px-4 py-2.5 font-semibold text-accent">2nd edition, CVPR 2027</a>
+                                <a href="../2026/index.html" class="block px-4 py-2.5 text-ink hover:text-accent">1st edition, ECCV 2026</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" data-menu aria-controls="mobile-menu" aria-expanded="false" aria-label="Menu" class="rounded-lg border border-[#b4d8e0] p-2.5 text-ink lg:hidden">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+                <div id="mobile-menu" class="hidden space-y-1 pb-4 lg:hidden">
+                    <a href="index.html#about" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">About</a>
+                    <a href="index.html#challenge" class="block rounded-lg px-3 py-2 bg-accent-soft font-semibold text-accent">Challenge</a>
+                    <a href="index.html#speakers" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Speakers</a>
+                    <a href="index.html#schedule" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Schedule</a>
+                    <a href="call-for-papers.html" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Call for Papers</a>
+                    <a href="index.html#organizers" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Organizers</a>
+                    <a href="index.html#contact" class="block rounded-lg px-3 py-2 text-ink hover:bg-black/5">Contact</a>
+                    <a href="../2026/index.html" class="block border-t border-line px-3 pt-3 font-semibold text-accent">1st edition, ECCV 2026</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main class="container mx-auto max-w-4xl px-4 py-10 md:py-14">
+        <header class="mb-10">
+            <p class="font-semibold text-accent">2nd EMR Workshop at CVPR 2027</p>
+            <h1 class="mt-2 text-4xl font-extrabold tracking-tight text-ink md:text-5xl">2nd VLNVerse Challenge</h1>
+            <p class="mt-4 text-[1.06rem] leading-relaxed">
+                Following the <a href="../2026/index.html#challenge" class="font-semibold text-accent underline underline-offset-4 hover:text-accent-deep">first challenge at ECCV 2026</a>, the second edition moves vision-language and object-goal navigation into scenes that change during an episode.
+            </p>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a href="https://github.com/sihaoevery/vlnverse_emr" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Code and data on GitHub</a>
+                <span class="btn btn-pending">CodaBench portal opens February 2027</span>
+            </div>
+        </header>
+
+        <section class="panel mb-8 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Two Tracks</h2>
+            <div class="grid gap-4 md:grid-cols-2">
+                <div class="info-card !p-5">
+                    <img src="img/challenge/vln.webp" alt="A wheeled robot at a doorway with the instruction: Go through the door and enter the living room." class="mb-4 aspect-[3/2] w-full rounded-xl object-cover" loading="lazy" decoding="async" />
+                    <h3 class="text-base font-bold text-ink">Track 1: Dynamic Vision-Language Navigation</h3>
+                    <p class="mt-1 text-sm leading-relaxed text-muted">Follow natural-language instructions while free paths become blocked and new shortcuts open.</p>
+                </div>
+                <div class="info-card !p-5">
+                    <img src="img/challenge/objnav.webp" alt="A wheeled robot at a desk with the instruction: Go to the desk and find the monitor." class="mb-4 aspect-[3/2] w-full rounded-xl object-cover" loading="lazy" decoding="async" />
+                    <h3 class="text-base font-bold text-ink">Track 2: Dynamic Object-Goal Navigation</h3>
+                    <p class="mt-1 text-sm leading-relaxed text-muted">Find a target object as the layout changes, deciding when to look again, clear an obstacle, or reroute.</p>
+                </div>
+            </div>
+            <div class="mt-6">
+            <p class="text-[1.05rem] leading-relaxed">
+                Obstacles move and doors open or close, so earlier observations and plans can go out of date. Agents must decide when to look again, whether to clear the way or take another route, and how to revise their plans.
+            </p>
+            <p class="mt-4 text-[1.05rem] leading-relaxed">
+                With <strong class="font-semibold text-ink">oracle manipulation</strong>, agents can grasp and move designated objects within a limited range. This removes low-level control and keeps the focus on planning and reasoning.
+            </p>
+            </div>
+        </section>
+
+        <section id="timeline" class="panel mb-8 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Tentative Timeline</h2>
+            <div class="grid gap-4 sm:grid-cols-3">
+                <div class="info-card">
+                    <p class="label">Launch</p>
+                    <p class="mt-2 text-xl font-extrabold tracking-tight text-ink">February 15, 2027</p>
+                    <p class="mt-1 text-sm text-muted">Scenes, container, and baselines</p>
+                </div>
+                <div class="info-card">
+                    <p class="label">Submissions close</p>
+                    <p class="mt-2 text-xl font-extrabold tracking-tight text-ink">May 15, 2027</p>
+                    <p class="mt-1 text-sm text-muted">Anywhere on Earth (AoE)</p>
+                </div>
+                <div class="info-card">
+                    <p class="label">Results</p>
+                    <p class="mt-2 text-xl font-extrabold tracking-tight text-ink">June 1, 2027</p>
+                    <p class="mt-1 text-sm text-muted">Sent to participants</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel mb-8 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Data and Setup</h2>
+            <div>
+                <div class="guide-item !pt-0">
+                    <h3 class="text-lg font-bold text-ink">Scenes</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">The challenge uses the hand-crafted VLNVerse scenes, simulated in NVIDIA Isaac Sim. The evaluation split is new and held out: its scenes and change patterns do not appear in the training data.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Hardware</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">Baselines run on a single workstation with an NVIDIA RTX 4090 GPU and 32 GB of system RAM.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Release</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">Existing data, simulator setup, and baselines are public on GitHub. Dynamic-scene configurations, task definitions, evaluation code, a tested container image, and a setup guide with pinned versions will be released at launch.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel mb-8 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Proposed Evaluation</h2>
+            <p class="mb-5 text-sm text-muted">
+                These rules are proposed and will be finalized at launch.
+            </p>
+            <div>
+                <div class="guide-item !pt-0">
+                    <h3 class="text-lg font-bold text-ink">Main ranking</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">Entries are ranked by task success, using average SR@3 across the two tracks. Ties are broken by lower mean normalized cost.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Cost</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">The evaluator logs every episode, including failed ones: agent decisions, re-observations, oracle interactions, path length, and retries. Each cost is normalized by the public baseline and shown next to success on the leaderboard.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Success and cost together</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">A second leaderboard view plots success rate against mean normalized cost and marks the entries on the Pareto front.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Just Enough recognition</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">This goes to the entry with the lowest mean normalized cost among those within 5 percentage points of the best success rate.</p>
+                </div>
+                <div class="guide-item">
+                    <h3 class="text-lg font-bold text-ink">Submission limit</h3>
+                    <p class="mt-1 text-[1.02rem] leading-relaxed">Each team may submit up to five times per day to the test split.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel mb-8 scroll-mt-20 rounded-2xl p-7 md:p-9">
+            <h2 class="section-title">Questions?</h2>
+            <p class="text-[1.05rem] leading-relaxed">
+                Contact Sihao Lin at <a href="mailto:linsihao6@gmail.com" class="font-semibold text-accent underline underline-offset-4 hover:text-accent-deep">linsihao6@gmail.com</a>. The benchmark discussion at the workshop will use challenge results as worked examples for a community cost-reporting checklist.
+            </p>
+            <div class="mt-7"><a href="index.html" class="btn btn-quiet">Back to homepage</a></div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-line py-8 text-center">
+        <p class="text-sm text-muted">&copy; 2027 EMR Workshop Organizers &middot; <a href="../2026/index.html" class="font-medium text-accent hover:underline">1st edition (ECCV 2026)</a></p>
+    </footer>
+</body>
+</html>

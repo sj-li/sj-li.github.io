@@ -9,3 +9,6 @@ node_modules/
 
 # Local GIF authoring workspace; published animations live in gif/.
 /gif_todo/
+
+# Local workshop proposal drafts; published workshop pages live in workshops/.
+/2nd_EMR/

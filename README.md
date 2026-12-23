@@ -13,6 +13,9 @@ assets/fonts/             Local icon fonts
 assets/papers/            Curated thumbnails and source/selection metadata
 gif/                      Published paper animations
 gif_todo/                 Local GIF authoring workspace (ignored by Git)
+projects/                 Paper project pages
+workshops/                Workshop homepages (e.g. workshops/emr/2026/, 2027/)
+2nd_EMR/                  Local EMR proposal drafts (ignored by Git)
 cv/                       Existing public CV URLs
 ```
 
